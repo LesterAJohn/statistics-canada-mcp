@@ -1,0 +1,325 @@
+{
+  "source": {
+    "localReference": "API-DOCS.md and docs/web-data-service.html (preserved user-provided files)",
+    "officialLandingPage": "https://www.statcan.gc.ca/eng/developers/wds",
+    "officialUserGuide": "https://www.statcan.gc.ca/en/developers/wds/user-guide",
+    "guideRevision": "1.6",
+    "officialOpenApiSpecification": false,
+    "snapshotReviewed": "2026-12-02",
+    "uncertainty": [
+      "The checked-in HTML is the official WDS landing page and enumerates 15 methods; it links to, but does not embed, the full user guide.",
+      "The official user guide adds getCodeSets as supplemental read-only operation, included here as a sixteenth operation.",
+      "The guide's getDataFromVectorByReferencePeriodRange parameter example inconsistently labels the ending range parameter. The URL example says endReferencePeriod; that documented URL spelling is used."
+    ]
+  },
+  "apiVersion": "Statistics Canada Web Data Service REST user-guide revision 1.6",
+  "environment": "Public Statistics Canada WDS API; no authenticated upstream environments documented",
+  "identityModel": "Caller identity and all agent/configuration state remain scoped by MCP tenant and user/account; public upstream data is not identity-scoped.",
+  "operations": [
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getChangedSeriesList",
+      "operationId": "getChangedSeriesList",
+      "toolName": "wds_get_changed_series_list",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getChangedCubeList/{releaseDate?}",
+      "operationId": "getChangedCubeList",
+      "toolName": "wds_get_changed_cube_list",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "releaseDate",
+          "required": false
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getCubeMetadata",
+      "operationId": "getCubeMetadata",
+      "toolName": "wds_get_cube_metadata",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "productIds",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getSeriesInfoFromCubePidCoord",
+      "operationId": "getSeriesInfoFromCubePidCoord",
+      "toolName": "wds_get_series_info_from_cube_pid_coord",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "series",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getSeriesInfoFromVector",
+      "operationId": "getSeriesInfoFromVector",
+      "toolName": "wds_get_series_info_from_vector",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "vectorIds",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getAllCubesList",
+      "operationId": "getAllCubesList",
+      "toolName": "wds_get_all_cubes_list",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getAllCubesListLite",
+      "operationId": "getAllCubesListLite",
+      "toolName": "wds_get_all_cubes_list_lite",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getChangedSeriesDataFromCubePidCoord",
+      "operationId": "getChangedSeriesDataFromCubePidCoord",
+      "toolName": "wds_get_changed_series_data_from_cube_pid_coord",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "series",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getChangedSeriesDataFromVector",
+      "operationId": "getChangedSeriesDataFromVector",
+      "toolName": "wds_get_changed_series_data_from_vector",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "vectorIds",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods",
+      "operationId": "getDataFromCubePidCoordAndLatestNPeriods",
+      "toolName": "wds_get_data_from_cube_pid_coord_and_latest_n_periods",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "series",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getDataFromVectorsAndLatestNPeriods",
+      "operationId": "getDataFromVectorsAndLatestNPeriods",
+      "toolName": "wds_get_data_from_vectors_and_latest_n_periods",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "series",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "POST",
+      "path": "/t1/wds/rest/getBulkVectorDataByRange",
+      "operationId": "getBulkVectorDataByRange",
+      "toolName": "wds_get_bulk_vector_data_by_range",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "vectorIds",
+          "required": true
+        },
+        {
+          "name": "startDataPointReleaseDate",
+          "required": true
+        },
+        {
+          "name": "endDataPointReleaseDate",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getDataFromVectorByReferencePeriodRange",
+      "operationId": "getDataFromVectorByReferencePeriodRange",
+      "toolName": "wds_get_data_from_vector_by_reference_period_range",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "vectorIds",
+          "required": true
+        },
+        {
+          "name": "startRefPeriod",
+          "required": true
+        },
+        {
+          "name": "endReferencePeriod",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getFullTableDownloadCSV/{productId}/{language}",
+      "operationId": "getFullTableDownloadCSV",
+      "toolName": "wds_get_full_table_download_c_s_v",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "productId",
+          "required": true
+        },
+        {
+          "name": "language",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getFullTableDownloadSDMX/{productId}",
+      "operationId": "getFullTableDownloadSDMX",
+      "toolName": "wds_get_full_table_download_s_d_m_x",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [
+        {
+          "name": "productId",
+          "required": true
+        }
+      ],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    },
+    {
+      "apiVersion": "WDS REST (documented user-guide revision 1.6)",
+      "method": "GET",
+      "path": "/t1/wds/rest/getCodeSets",
+      "operationId": "getCodeSets",
+      "toolName": "wds_get_code_sets",
+      "classification": "read-only",
+      "permissions": [
+        "public Statistics Canada WDS data"
+      ],
+      "parameters": [],
+      "implementationStatus": "implemented",
+      "testMapping": "tests/statistics-canada-wds.test.js"
+    }
+  ],
+  "excludedOperations": []
+}

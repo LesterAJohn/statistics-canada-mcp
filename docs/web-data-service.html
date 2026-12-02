@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<!--[if lt IE 9]><html lang="en" dir="ltr" class="no-js"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en" dir="ltr" class="no-js" xmlns="http://www.w3.org/1999/xhtml">
+<!--<![endif]-->
+  <head>
+    <meta charset="utf-8" />
+<meta name="description" content="Statistics Canada has developed a Web Data Service that provides access to data and metadata that we release each business day. This is a good option for users who want to consume a discrete amount of data points updates to Statistics Canada data. To obtain information on how to use and consume our Web Data Service, please read the Web Data Service User Guide." />
+<meta name="keywords" content="none" />
+<link rel="canonical" href="https://www.statcan.gc.ca/en/developers/wds" />
+<link rel="schema.dcterms" href="http://purl.org/dc/terms/" />
+<meta name="dcterms.title" content="Web Data Service (WDS)" />
+<meta name="dcterms.creator" content="Government of Canada, Statistics Canada" />
+<meta name="dcterms.subject" content="none" title="gcstc" />
+<meta name="dcterms.description" content="Statistics Canada has developed a Web Data Service that provides access to data and metadata that we release each business day. This is a good option for users who want to consume a discrete amount of data points updates to Statistics Canada data. To obtain information on how to use and consume our Web Data Service, please read the Web Data Service User Guide." />
+<meta name="dcterms.language" content="eng" title="ISO639-2/T" />
+<meta name="dcterms.issued" content="2016-10-27" title="W3CDTF" />
+<meta name="dcterms.modified" content="2025-12-10" title="W3CDTF" />
+<meta name="dcterms:service" content="StatCan" />
+<meta name="dcterms:accessRights" content="2" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="text/javascript">window.imConfigPath = "https://www.statcan.gc.ca/en/json/"</script>
+<link rel="icon" href="/themes/custom/stc_bootstrap/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://www.statcan.gc.ca/en/developers/wds" />
+<link rel="alternate" hreflang="fr" href="https://www.statcan.gc.ca/fr/developpeurs/sdw" />
+
+    <title>Web Data Service (WDS)</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_s5vgKuMlyApUJtpDDNvvzpFy3XqpQydk4k0QxH7--Tc.css?delta=0&amp;language=en&amp;theme=wcms_bootstrap&amp;include=eJx1jlESwiAMRC-EciQmYEqjQJgkbe3tbfHHGfVvs_smu6CKFqjdMRmLT6rXjA0FSji0g-945oodMv7LK2UBI26hklEe8henSzyvYNwphc5iUNSppRCZTU2g-1w4Qrmo7YVadrqrYfURFN2Wqv4nR0ptJRv9FdqxWPxv-0134dty7NEUVrohv-GJiqGE8y-q25720TkJVNxYHsMvFAVk9zZjxUtOG8YXaCKMBg" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_BI7lIG_mg99_n4Zp9Yuixzr7mtmILpvkaBTI2TuICO8.css?delta=1&amp;language=en&amp;theme=wcms_bootstrap&amp;include=eJx1jlESwiAMRC-EciQmYEqjQJgkbe3tbfHHGfVvs_smu6CKFqjdMRmLT6rXjA0FSji0g-945oodMv7LK2UBI26hklEe8henSzyvYNwphc5iUNSppRCZTU2g-1w4Qrmo7YVadrqrYfURFN2Wqv4nR0ptJRv9FdqxWPxv-0134dty7NEUVrohv-GJiqGE8y-q25720TkJVNxYHsMvFAVk9zZjxUtOG8YXaCKMBg" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_FtojvIwIjPkZgoaSAlw6-4HoEjY_M2sh_y_B40Je2wo.css?delta=2&amp;language=en&amp;theme=wcms_bootstrap&amp;include=eJx1jlESwiAMRC-EciQmYEqjQJgkbe3tbfHHGfVvs_smu6CKFqjdMRmLT6rXjA0FSji0g-945oodMv7LK2UBI26hklEe8henSzyvYNwphc5iUNSppRCZTU2g-1w4Qrmo7YVadrqrYfURFN2Wqv4nR0ptJRv9FdqxWPxv-0134dty7NEUVrohv-GJiqGE8y-q25720TkJVNxYHsMvFAVk9zZjxUtOG8YXaCKMBg" />
+
+    <script src="//assets.adobedtm.com/be5dfd287373/8f0ead8a37e7/launch-09394abc039d.min.js"></script>
+
+  </head>
+  <body class="path-node page-node-type-wcms-product-basic has-glyphicons wcms-bootstrap theme-gcweb">
+    <nav aria-label="Skip links">
+      <ul id="wb-tphp">
+        <li class="wb-slc">
+          <a class="wb-sl" href="#wb-cont">
+            Skip to main content
+          </a>
+        </li>
+        <li class="wb-slc">
+          <a class="wb-sl" href="#wb-info">
+            Skip to footer
+          </a>
+        </li>
+      </ul>
+    </nav>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+  
+        <header class="navbar navbar-default" id="navbar" role="banner">
+            <div id="wb-bnr" class=" container ">
+        <section id="wb-lng" class="visible-md visible-lg text-right">
+          <h2 class="wb-inv">Language selection</h2>
+          <div class="row">
+            <div class="col-md-12">
+                <div class="region region-language-toggle">
+    <section class="language-switcher-language-url block block-wxt-library block-wxt-language-blocklanguage-interface clearfix" id="block-wcms-languageswitcher" data-block-plugin-id="wxt_language_block:language_interface">
+  
+      <h2 class="wb-inv">WxT Language switcher</h2>
+    
+
+      <ul class="links list-inline mrgn-bttm-0">                    <li><a href="/fr/developpeurs/sdw" class="language-link" lang="fr" hreflang="fr" data-drupal-link-system-path="node/32531"><span class="hidden-xs">Français</span><abbr title="Français" class="visible-xs h3 mrgn-tp-sm mrgn-bttm-0 text-uppercase">fr</abbr></a></li></ul>
+  </section>
+
+  </div>
+
+            </div>
+          </div>
+        </section>
+        <div class="row">
+            <div class="region col-xs-9 col-sm-5 col-md-4 region-banner">
+      <div class="brand">
+        <a href="https://www.canada.ca/en.html">
+      <img id="header-logo" src="/themes/custom/stc_bootstrap/assets/sig-blk-gov-en.svg" alt="Government of Canada" />
+      <span class="wb-inv">
+        / <span lang="fr">Gouvernement du Canada</span>
+      </span>
+    </a>
+  </div>
+
+  </div>
+
+          <section class="wb-mb-links col-sm-offset-4 col-xs-4 col-sm-3 visible-sm visible-xs" id="wb-glb-mn">
+            <h2>Search and menus</h2>
+            <ul class="list-inline text-right chvrn">
+              <li>
+                <a href="#mb-pnl" title="Search and menus" aria-controls="mb-pnl" class="overlay-lnk" role="button">
+                  <span class="glyphicon glyphicon-search">
+                    <span class="glyphicon glyphicon-th-list">
+                      <span class="wb-inv">Search and menus</span>
+                    </span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+            <div id="mb-pnl"></div>
+          </section>
+            <div class="region region-search">
+    <section  class="wxt-search-block-form block clearfix col-lg-offset-2 col-md-offset-2 col-xs-6 text-right visible-md visible-lg" data-drupal-selector="wxt-search-block-form" id="wb-srch" data-block-plugin-id="wxt_search_form_block">
+  
+      <h2 class="block-title">WxT Search form</h2>
+    
+
+      <form action="https://www.statcan.gc.ca/search/results/site-search" method="get" id="wxt-search-block-form" accept-charset="UTF-8" class="search-form search-block-form form-inline" role="search">
+  <div class="form-item js-form-item form-type-search js-form-type-search form-item-q js-form-item-q form-no-label form-group">
+      <label for="wb-srch-q" class="control-label sr-only">Search Statistics Canada</label>
+  
+  
+  <input data-drupal-selector="wb-srch-q" class="form-search form-control" placeholder="Search Statistics Canada" type="search" id="wb-srch-q" name="q" value="" size="27" maxlength="150" />
+
+  
+  
+  </div>
+<div class="submit form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-submit-container" id="edit-submit-container"><button class="btn-primary button js-form-submit form-submit btn icon-before" data-drupal-selector="wb-srch-sub" type="submit" id="wb-srch-sub" name="op" value="" title="Search"><span class="icon glyphicon glyphicon-search" aria-hidden="true"></span><span class="wb-inv">Search</span></button></div>
+<input data-drupal-selector="edit-fq" type="hidden" name="fq" value="stclac:2" />
+</form>
+
+  </section>
+
+
+  </div>
+
+        </div>
+      </div>
+              <nav role="navigation" id="wb-sm" class="wb-menu visible-md visible-lg" data-trgt="mb-pnl" data-trgt="mb-pnl">
+      <div class="pnl-strt container nvbar">
+      <h2 class="wb-inv">Topics menu</h2>
+      <div class="row">
+        <ul class="list-inline menu" role="menubar">
+          <li><a href="https://www150.statcan.gc.ca/n1/en/subjects?MM=1" class="item">Subjects</a></li>
+          <li><a href="https://www150.statcan.gc.ca/n1/en/type/data?MM=1" class="item">Data</a></li>
+          <li><a href="https://www150.statcan.gc.ca/n1/en/type/analysis?MM=1" class="item">Analysis</a></li>
+          <li><a href="#reference" class="item">Reference</a>
+            <ul class="sm list-unstyled" id="reference" role="menu">
+              <li><a href="https://www150.statcan.gc.ca/n1/en/type/reference?MM=1">Reference resources</a></li>
+              <li><a href="https://www.statcan.gc.ca/en/concepts/index?MM=1">Standards, data sources and methods</a></li>
+              <li class="slflnk"><a href="https://www.statcan.gc.ca/en/reference?MM=1">Reference &#8211; Main page</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.statcan.gc.ca/en/geography?MM=1" class="item">Geography</a></li>
+          <li><a href="#census" class="item">Census</a>
+            <ul class="sm list-unstyled" id="census" role="menu">
+              <li><a href="https://www.census.gc.ca/en/index?MM=1">2026 Census</a></li>
+              <li><a href="https://www12.statcan.gc.ca/census-recensement/index-eng.cfm?MM=1">Census of Population</a></li>
+              <li><a href="https://www.statcan.gc.ca/en/census-agriculture?MM=1">Census of Agriculture</a></li>
+              <li><a href="https://www.statcan.gc.ca/en/census-environment?MM=1">Census of Environment</a></li>
+              <li><a href="https://www.statcan.gc.ca/en/census/census-engagement?MM=1">Census engagement</a></li>
+              <li class="slflnk"><a href="https://www.statcan.gc.ca/en/census?MM=1">Census &#8211; Main page</a></li>
+            </ul>
+          </li>
+          <li><a href="#surveys" class="item">Surveys and statistical programs</a>
+            <ul class="sm list-unstyled" id="surveys" role="menu">
+              <li><a href="https://www.statcan.gc.ca/en/survey/index?MM=1">Information for survey participants</a></li>
+              <li><a href="https://www150.statcan.gc.ca/n1/en/type/surveys?MM=1">Results and documentation of surveys and statistical programs</a></li>
+              <li><a href="https://www.statcan.gc.ca/en/our-data?MM=1">Using new and existing data for official statistics</a></li>
+              <li class="slflnk"><a href="https://www.statcan.gc.ca/en/surveys?MM=1">Surveys and statistical programs &#8211; Main page</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.statcan.gc.ca/en/about/statcan?MM=1" class="item">About StatCan</a></li>
+          <li><a href="https://www.canada.ca/en.html" class="item">Canada.ca</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+              <div class="region region-breadcrumb">
+      <nav id="wb-bc" property="breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb">
+              <li >
+                      <a href="/en">Home</a>
+                  </li>
+              <li >
+                      <a href="https://www.statcan.gc.ca/en/about">About Statistics Canada</a>
+                  </li>
+              <li >
+                      <a href="https://www.statcan.gc.ca/en/developers">Developers</a>
+                  </li>
+          </ol>
+  </div>
+</nav>
+
+
+  </div>
+
+    </header>
+  
+
+  <div class="container">
+    <div class="row">
+
+                              <div class="highlighted">  <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+</div>
+              
+                  <main role="main" property="mainContentOfPage"  class="col-md-12 main-container container js-quickedit-main-content">
+
+                                                        <div class="region region-header">
+      
+      
+                  <h1 property="name" id="wb-cont" class="gc-thickline">Web Data Service (WDS)</h1>
+            
+
+  </div>
+
+                                        <section>
+                    
+                    
+                    
+                                <a id="main-content"></a>
+                          <div class="region region-content">
+      <article class="wcms-product-basic is-promoted full clearfix">
+
+  
+    
+
+  
+  <div class="content">
+    
+            <div class="field field--name-field-basic__body field--type-text-with-summary field--label-hidden field--item"><p>Statistics Canada has developed a Web Data Service that provides access to data and metadata that we release each business day. This is a good option for users who want to consume a discrete amount of data points updates to Statistics Canada data.</p>
+
+<p>To obtain information on how to use and consume our Web Data Service, please read the <a href="https://www.statcan.gc.ca/en/developers/wds/user-guide">Web Data Service User Guide</a>.</p>
+
+<p>The Statistics Canada SDMX REST web services provide access to the time series made available on the Statistics Canada's website in a structured form. For more information, please see the <a href="https://www.statcan.gc.ca/en/developers/sdmx/user-guide">Statistical Data and Metadata Exchange (SDMX) User Guide</a>.</p>
+
+<p>Our Web Data Service gives developers access to Statistics Canada data via the following 15 methods:</p>
+
+<ul>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a10-1">getChangedSeriesList</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a10-2">getChangedCubeList</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a11-1">getCubeMetadata</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a11-2">getSeriesInfoFromCubePidCoord</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a11-3">getSeriesInfoFromVector</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a11-4">getAllCubesList</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a11-5">getAllCubesListLite</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-1">getChangedSeriesDataFromCubePidCoord</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-2">getChangedSeriesDataFromVector</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-3">getDataFromCubePidCoordAndLatestNPeriods</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-4">getDataFromVectorsAndLatestNPeriods</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-5">getBulkVectorDataByRange</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-5a">getDataFromVectorByReferencePeriodRange</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-6">getFullTableDownloadCSV</a></li>
+	<li><a href="https://www.statcan.gc.ca/en/developers/wds/user-guide#a12-7">getFullTableDownloadSDMX</a></li>
+</ul>
+
+<p>Please note that CANSIM table numbers are now referred to as Product IDs (PID). For reference, a look-up table providing the <a href="https://www.statcan.gc.ca/en/developers/concordance">concordance between CANSIM table numbers and the new Product IDs</a> is available.</p>
+
+<p>For access to a file which contains all data and metadata released by Statistics Canada each business day, please see the <a href="https://www.statcan.gc.ca/en/developers/df">Delta File</a> service.</p>
+</div>
+      
+  </div>
+
+</article>
+
+
+  </div>
+
+                            <div class="pagedetails region region-content-footer">
+    <div class="row">
+      
+<section id="block-wcms-datemodifiedblock" class="col-xs-12 col-sm-12 col-md-12 block block-wxt-library block-date-modified-block clearfix" data-block-plugin-id="date_modified_block">
+  
+    
+
+      <dl id="wb-dtmd">
+<dt>Date modified:</dt>
+<dd><time property="dateModified">2025-12-10</time></dd></dl>
+  </section>
+
+    </div>
+  </div>
+
+                              </section>
+
+      </main>
+
+                        
+                        
+    </div>
+  </div>
+
+
+
+              <footer id="wb-info">
+    <h2 class="wb-inv">About this site</h2>
+    <div class="gc-contextual">
+      <div class="container">
+        <nav>
+          <h3>Statistics Canada</h3>
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+            <li><a href="https://www.statcan.gc.ca/en/reference/refcentre/index">Contact StatCan</a></li>
+            <li><a href="https://www.statcan.gc.ca/en/trust">Trust Centre</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="gc-main-footer">
+      <div class="container">
+        <nav>
+          <h3>Government of Canada</h3>
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+            <li><a href="https://www.canada.ca/en/contact.html">All contacts</a></li>
+            <li><a href="https://www.canada.ca/en/government/dept.html">Departments and agencies</a></li>
+            <li><a href="https://www.canada.ca/en/government/system.html">About government</a></li>
+          </ul>
+          <h4><span class="wb-inv">Themes and topics</span></h4>
+          <ul class="list-unstyled colcount-sm-2 colcount-md-3">
+            <li><a href="https://www.canada.ca/en/services/jobs.html">Jobs</a></li>
+            <li><a href="https://www.canada.ca/en/services/immigration-citizenship.html">Immigration and citizenship</a></li>
+            <li><a href="https://travel.gc.ca/">Travel and tourism</a></li>
+            <li><a href="https://www.canada.ca/en/services/business.html">Business</a></li>
+            <li><a href="https://www.canada.ca/en/services/benefits.html">Benefits</a></li>
+            <li><a href="https://www.canada.ca/en/services/health.html">Health</a></li>
+            <li><a href="https://www.canada.ca/en/services/taxes.html">Taxes</a></li>
+            <li><a href="https://www.canada.ca/en/services/environment.html">Environment and natural resources</a></li>
+            <li><a href="https://www.canada.ca/en/services/defence.html">National security and defence</a></li>
+            <li><a href="https://www.canada.ca/en/services/culture.html">Culture, history and sport</a></li>
+            <li><a href="https://www.canada.ca/en/services/policing.html">Policing, justice and emergencies</a></li>
+            <li><a href="https://www.canada.ca/en/services/transport.html">Transport and infrastructure</a></li>
+            <li><a href="https://international.gc.ca/world-monde/index.aspx?lang=eng">Canada and the world</a></li>
+            <li><a href="https://www.canada.ca/en/services/finance.html">Money and finance</a></li>
+            <li><a href="https://www.canada.ca/en/services/science.html">Science and innovation</a></li>
+            <li><a href="https://www.canada.ca/en/services/indigenous-peoples.html">Indigenous peoples</a></li>
+            <li><a href="https://www.canada.ca/en/services/veterans.html">Veterans and military</a></li>
+            <li><a href="https://www.canada.ca/en/services/youth.html">Youth</a></li>
+            <li><a href="https://www.canada.ca/en/services/life-events.html">Manage life events</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="gc-sub-footer">
+      <div class="container d-flex align-items-center">
+        <nav>
+          <h3 class="wb-inv">Government of Canada Corporate</h3>
+          <ul>
+            <li><a href="https://www.canada.ca/en/social.html">Social media</a></li>
+            <li><a href="https://www.canada.ca/en/mobile.html">Mobile applications</a></li>
+            <li><a href="https://www.canada.ca/en/government/about-canada-ca.html">About Canada.ca</a></li>
+            <li><a href="https://www.statcan.gc.ca/en/terms-conditions">Terms and conditions</a></li>
+            <li><a href="https://www.statcan.gc.ca/en/about/transparency/privacy">Privacy</a></li>
+          </ul>
+        </nav>
+        <div class="wtrmrk align-self-end">
+          <img src='/libraries/theme-gcweb/assets/wmms-blk.svg' alt="Symbol of the Government of Canada">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+      
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"en\/","currentPath":"node\/32531","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"statistics":{"data":{"nid":"32531"},"url":"\/core\/modules\/statistics\/statistics.php"},"ajaxTrustedUrl":{"https:\/\/www.statcan.gc.ca\/search\/results\/site-search":true},"user":{"uid":0,"permissionsHash":"b7c834737d201f4fcd8cf283caa024dadcfeceea2ce33b2f751301f6f15c6248"}}</script>
+<script src="/sites/default/files/js/js_QxyMzoBHh1Qvrj1DqpxOQBF1t6R0hIbXgAMlPogksCY.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=wcms_bootstrap&amp;include=eJyNjtEOwjAIRX-os5_UQIeVpCsNxdX9vXVRF40PvsHJgXtRxJopVI-vKVSlwIXNvZGvUmUldc3AuBnH5me9Vsing7gelxZgFqQABfK2a1_7X1I4j-CRtrtHiZQFIU8tKld7fuKy8qOBlGWcJ1L_G7t-s5AZFXTzdqGFphQ74QfvZBMK9Tur129J"></script>
+<script src="/libraries/wet-boew/js/wet-boew.min.js?tnzcwj"></script>
+<script src="/sites/default/files/js/js__ln4m-O1Jk4fsnebugxbfWYGiyYIREdX7FJOi7mkh3w.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=wcms_bootstrap&amp;include=eJyNjtEOwjAIRX-os5_UQIeVpCsNxdX9vXVRF40PvsHJgXtRxJopVI-vKVSlwIXNvZGvUmUldc3AuBnH5me9Vsing7gelxZgFqQABfK2a1_7X1I4j-CRtrtHiZQFIU8tKld7fuKy8qOBlGWcJ1L_G7t-s5AZFXTzdqGFphQ74QfvZBMK9Tur129J"></script>
+<script src="/libraries/theme-gcweb/js/theme.min.js?tnzcwj"></script>
+
+  </body>
+</html>
